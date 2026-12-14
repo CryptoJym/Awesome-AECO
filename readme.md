@@ -1342,6 +1342,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open dataset mapping U.S. State DOT price-adjustment specifications to official BLS Producer Price Index series, with CSV/XLSX tables and preliminary-vs-final revision vintages (Zenodo DOI 10.5281/zenodo.24755641). Licensed CC0 1.0.
   *Website: [thepricechart.com/crosswalk](https://thepricechart.com/crosswalk/) · GitHub: [thepricechart/us-construction-bls-ppi-revision-benchmark](https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark)*
 
+- **Workgrade Construction v1**
+  Eighteen synthetic estimating cases in JSON test how AI handles conflicting specifications, missing bid items and change orders that require written approval. Licensed CC BY 4.0.
+  *Website: [workgrade.org](https://workgrade.org/datasets/business-tasks/) · GitHub: [WorkgradeAI/workgrade-benchmarks](https://github.com/WorkgradeAI/workgrade-benchmarks)*
+
 ## FAQ
 
 ### What is AECO?
